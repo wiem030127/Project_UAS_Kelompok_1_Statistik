@@ -1,6 +1,6 @@
 """ANGGOTA 1 (Taqwim) - System & Benchmarking Engineer
 Mengubah sheet Data_Mentah (xlsx) menjadi CSV mentah, memeriksa struktur data,
-dan mencatat spesifikasi lingkungan uji ke docs/spesifikasi_lingkungan.md
+dan mencatat spesifikasi lingkungan uji ke docs/spesifikasi_leptop.md
 """
 import platform
 import sys
