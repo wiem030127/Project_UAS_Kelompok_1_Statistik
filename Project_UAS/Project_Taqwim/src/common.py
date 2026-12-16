@@ -1,4 +1,4 @@
-"""Konfigurasi bersama untuk semua script (jalankan script dari folder Project UAS)."""
+"""Konfigurasi bersama untuk semua script (menjalankan script dari folder Project UAS)."""
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
