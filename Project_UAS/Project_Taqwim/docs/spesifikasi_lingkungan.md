@@ -1,4 +1,4 @@
-# Spesifikasi Leptop Uji
+# Spesifikasi Lingkungan Uji
 
 |----------------|--------------------------------------------------------------------------------------|
 |    Komponen    |                                 SPESIFIKASI                                          |
