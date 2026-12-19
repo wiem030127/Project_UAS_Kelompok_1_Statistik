@@ -54,5 +54,5 @@ Catatan: data waktu dan rasio kompresi berasal dari berkas
 Topik05_Kompresi_Data_Mahasiswa.xlsx (sheet Data_Mentah) yang disediakan IBU dosen/mata kuliah,
 bukan hasil pengukuran sendiri. Spesifikasi di atas adalah lingkungan analisis.
 """
-(DOCS / "spesifikasi_leptop.md").write_text(teks, encoding="utf-8")
-print("Tersimpan  :", DOCS / "spesifikasi_leptop.md")
+(DOCS / "spesifikasi_lingkungan.md").write_text(teks, encoding="utf-8")
+print("Tersimpan  :", DOCS / "spesifikasi_lingkungan.md")
